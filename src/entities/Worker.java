@@ -13,7 +13,6 @@ public class Worker {
     private Double baseSalary;
 
     private Department department;
-
     private List<HourContract> contracts = new ArrayList<>();
     
 
@@ -73,12 +72,10 @@ public class Worker {
     }
 
     public void addContract(HourContract contract){
-
         contracts.add(contract);
     }
 
     public void removerContract(HourContract contract){
-
         contracts.remove(contract);
 
     }
